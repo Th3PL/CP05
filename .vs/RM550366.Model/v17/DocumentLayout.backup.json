@@ -1,0 +1,241 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\labsfiap\\source\\repos\\RM550366.Model\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{688B3596-6AC8-40CD-A431-583710A4FB32}|RM551104.OficinaUI\\RM551104.OficinaUI.csproj|c:\\users\\labsfiap\\source\\repos\\rm550366.model\\rm551104.oficinaui\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{688B3596-6AC8-40CD-A431-583710A4FB32}|RM551104.OficinaUI\\RM551104.OficinaUI.csproj|solutionrelative:rm551104.oficinaui\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{688B3596-6AC8-40CD-A431-583710A4FB32}|RM551104.OficinaUI\\RM551104.OficinaUI.csproj|c:\\users\\labsfiap\\source\\repos\\rm550366.model\\rm551104.oficinaui\\controllers\\ordemservicoescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{688B3596-6AC8-40CD-A431-583710A4FB32}|RM551104.OficinaUI\\RM551104.OficinaUI.csproj|solutionrelative:rm551104.oficinaui\\controllers\\ordemservicoescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{688B3596-6AC8-40CD-A431-583710A4FB32}|RM551104.OficinaUI\\RM551104.OficinaUI.csproj|c:\\users\\labsfiap\\source\\repos\\rm550366.model\\rm551104.oficinaui\\rm551104.oficinaui.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{688B3596-6AC8-40CD-A431-583710A4FB32}|RM551104.OficinaUI\\RM551104.OficinaUI.csproj|solutionrelative:rm551104.oficinaui\\rm551104.oficinaui.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE25113C-E022-4C73-B202-167CF676AA7A}|RM550366.Business\\RM550366.Business.csproj|c:\\users\\labsfiap\\source\\repos\\rm550366.model\\rm550366.business\\ordemservicoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE25113C-E022-4C73-B202-167CF676AA7A}|RM550366.Business\\RM550366.Business.csproj|solutionrelative:rm550366.business\\ordemservicoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3BFE99FD-4D7C-41C2-A279-FEEE00F56226}|RM550366.Data\\RM550366.Data.csproj|c:\\users\\labsfiap\\source\\repos\\rm550366.model\\rm550366.data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3BFE99FD-4D7C-41C2-A279-FEEE00F56226}|RM550366.Data\\RM550366.Data.csproj|solutionrelative:rm550366.data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE25113C-E022-4C73-B202-167CF676AA7A}|RM550366.Business\\RM550366.Business.csproj|c:\\users\\labsfiap\\source\\repos\\rm550366.model\\rm550366.business\\iordemservicoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE25113C-E022-4C73-B202-167CF676AA7A}|RM550366.Business\\RM550366.Business.csproj|solutionrelative:rm550366.business\\iordemservicoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE25113C-E022-4C73-B202-167CF676AA7A}|RM550366.Business\\RM550366.Business.csproj|c:\\users\\labsfiap\\source\\repos\\rm550366.model\\rm550366.business\\mecanicoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE25113C-E022-4C73-B202-167CF676AA7A}|RM550366.Business\\RM550366.Business.csproj|solutionrelative:rm550366.business\\mecanicoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE25113C-E022-4C73-B202-167CF676AA7A}|RM550366.Business\\RM550366.Business.csproj|c:\\users\\labsfiap\\source\\repos\\rm550366.model\\rm550366.business\\rm550366.business.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{CE25113C-E022-4C73-B202-167CF676AA7A}|RM550366.Business\\RM550366.Business.csproj|solutionrelative:rm550366.business\\rm550366.business.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{993BF949-6332-40A2-9D07-1AF48400CFFB}|RM550366.Model\\RM550366.Model.csproj|c:\\users\\labsfiap\\source\\repos\\rm550366.model\\rm550366.model\\ordemservico.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{993BF949-6332-40A2-9D07-1AF48400CFFB}|RM550366.Model\\RM550366.Model.csproj|solutionrelative:rm550366.model\\ordemservico.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3BFE99FD-4D7C-41C2-A279-FEEE00F56226}|RM550366.Data\\RM550366.Data.csproj|c:\\users\\labsfiap\\source\\repos\\rm550366.model\\rm550366.data\\applicationdbcontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3BFE99FD-4D7C-41C2-A279-FEEE00F56226}|RM550366.Data\\RM550366.Data.csproj|solutionrelative:rm550366.data\\applicationdbcontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3BFE99FD-4D7C-41C2-A279-FEEE00F56226}|RM550366.Data\\RM550366.Data.csproj|c:\\users\\labsfiap\\source\\repos\\rm550366.model\\rm550366.data\\rm550366.data.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{3BFE99FD-4D7C-41C2-A279-FEEE00F56226}|RM550366.Data\\RM550366.Data.csproj|solutionrelative:rm550366.data\\rm550366.data.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE25113C-E022-4C73-B202-167CF676AA7A}|RM550366.Business\\RM550366.Business.csproj|c:\\users\\labsfiap\\source\\repos\\rm550366.model\\rm550366.business\\imecanicoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE25113C-E022-4C73-B202-167CF676AA7A}|RM550366.Business\\RM550366.Business.csproj|solutionrelative:rm550366.business\\imecanicoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{993BF949-6332-40A2-9D07-1AF48400CFFB}|RM550366.Model\\RM550366.Model.csproj|c:\\users\\labsfiap\\source\\repos\\rm550366.model\\rm550366.model\\mecanico.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{993BF949-6332-40A2-9D07-1AF48400CFFB}|RM550366.Model\\RM550366.Model.csproj|solutionrelative:rm550366.model\\mecanico.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\labsfiap\\source\\repos\\RM550366.Model\\RM551104.OficinaUI\\appsettings.json",
+              "RelativeDocumentMoniker": "RM551104.OficinaUI\\appsettings.json",
+              "ToolTip": "C:\\Users\\labsfiap\\source\\repos\\RM550366.Model\\RM551104.OficinaUI\\appsettings.json",
+              "RelativeToolTip": "RM551104.OficinaUI\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-07T23:54:32.506Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "OrdemServicoesController.cs",
+              "DocumentMoniker": "C:\\Users\\labsfiap\\source\\repos\\RM550366.Model\\RM551104.OficinaUI\\Controllers\\OrdemServicoesController.cs",
+              "RelativeDocumentMoniker": "RM551104.OficinaUI\\Controllers\\OrdemServicoesController.cs",
+              "ToolTip": "C:\\Users\\labsfiap\\source\\repos\\RM550366.Model\\RM551104.OficinaUI\\Controllers\\OrdemServicoesController.cs",
+              "RelativeToolTip": "RM551104.OficinaUI\\Controllers\\OrdemServicoesController.cs",
+              "ViewState": "AgIAAKUAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T23:54:17.111Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "RM551104.OficinaUI",
+              "DocumentMoniker": "C:\\Users\\labsfiap\\source\\repos\\RM550366.Model\\RM551104.OficinaUI\\RM551104.OficinaUI.csproj",
+              "RelativeDocumentMoniker": "RM551104.OficinaUI\\RM551104.OficinaUI.csproj",
+              "ToolTip": "C:\\Users\\labsfiap\\source\\repos\\RM550366.Model\\RM551104.OficinaUI\\RM551104.OficinaUI.csproj",
+              "RelativeToolTip": "RM551104.OficinaUI\\RM551104.OficinaUI.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-07T23:52:38.604Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "OrdemServicoService.cs",
+              "DocumentMoniker": "C:\\Users\\labsfiap\\source\\repos\\RM550366.Model\\RM550366.Business\\OrdemServicoService.cs",
+              "RelativeDocumentMoniker": "RM550366.Business\\OrdemServicoService.cs",
+              "ToolTip": "C:\\Users\\labsfiap\\source\\repos\\RM550366.Model\\RM550366.Business\\OrdemServicoService.cs",
+              "RelativeToolTip": "RM550366.Business\\OrdemServicoService.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAtwCwAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T23:40:30.97Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "RM550366.Business",
+              "DocumentMoniker": "C:\\Users\\labsfiap\\source\\repos\\RM550366.Model\\RM550366.Business\\RM550366.Business.csproj",
+              "RelativeDocumentMoniker": "RM550366.Business\\RM550366.Business.csproj",
+              "ToolTip": "C:\\Users\\labsfiap\\source\\repos\\RM550366.Model\\RM550366.Business\\RM550366.Business.csproj",
+              "RelativeToolTip": "RM550366.Business\\RM550366.Business.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-07T23:33:22.237Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MecanicoService.cs",
+              "DocumentMoniker": "C:\\Users\\labsfiap\\source\\repos\\RM550366.Model\\RM550366.Business\\MecanicoService.cs",
+              "RelativeDocumentMoniker": "RM550366.Business\\MecanicoService.cs",
+              "ToolTip": "C:\\Users\\labsfiap\\source\\repos\\RM550366.Model\\RM550366.Business\\MecanicoService.cs",
+              "RelativeToolTip": "RM550366.Business\\MecanicoService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFwAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T23:33:53.982Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IOrdemServicoService.cs",
+              "DocumentMoniker": "C:\\Users\\labsfiap\\source\\repos\\RM550366.Model\\RM550366.Business\\IOrdemServicoService.cs",
+              "RelativeDocumentMoniker": "RM550366.Business\\IOrdemServicoService.cs",
+              "ToolTip": "C:\\Users\\labsfiap\\source\\repos\\RM550366.Model\\RM550366.Business\\IOrdemServicoService.cs",
+              "RelativeToolTip": "RM550366.Business\\IOrdemServicoService.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T23:31:28.915Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ApplicationDbContextFactory.cs",
+              "DocumentMoniker": "C:\\Users\\labsfiap\\source\\repos\\RM550366.Model\\RM550366.Data\\ApplicationDbContextFactory.cs",
+              "RelativeDocumentMoniker": "RM550366.Data\\ApplicationDbContextFactory.cs",
+              "ToolTip": "C:\\Users\\labsfiap\\source\\repos\\RM550366.Model\\RM550366.Data\\ApplicationDbContextFactory.cs",
+              "RelativeToolTip": "RM550366.Data\\ApplicationDbContextFactory.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAwBMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T23:20:20.772Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\labsfiap\\source\\repos\\RM550366.Model\\RM550366.Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "RM550366.Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\labsfiap\\source\\repos\\RM550366.Model\\RM550366.Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "RM550366.Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T23:19:27.256Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "RM550366.Data",
+              "DocumentMoniker": "C:\\Users\\labsfiap\\source\\repos\\RM550366.Model\\RM550366.Data\\RM550366.Data.csproj",
+              "RelativeDocumentMoniker": "RM550366.Data\\RM550366.Data.csproj",
+              "ToolTip": "C:\\Users\\labsfiap\\source\\repos\\RM550366.Model\\RM550366.Data\\RM550366.Data.csproj",
+              "RelativeToolTip": "RM550366.Data\\RM550366.Data.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-07T23:19:00.928Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "OrdemServico.cs",
+              "DocumentMoniker": "C:\\Users\\labsfiap\\source\\repos\\RM550366.Model\\RM550366.Model\\OrdemServico.cs",
+              "RelativeDocumentMoniker": "RM550366.Model\\OrdemServico.cs",
+              "ToolTip": "C:\\Users\\labsfiap\\source\\repos\\RM550366.Model\\RM550366.Model\\OrdemServico.cs",
+              "RelativeToolTip": "RM550366.Model\\OrdemServico.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAowCQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T23:18:43.36Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "IMecanicoService.cs",
+              "DocumentMoniker": "C:\\Users\\labsfiap\\source\\repos\\RM550366.Model\\RM550366.Business\\IMecanicoService.cs",
+              "RelativeDocumentMoniker": "RM550366.Business\\IMecanicoService.cs",
+              "ToolTip": "C:\\Users\\labsfiap\\source\\repos\\RM550366.Model\\RM550366.Business\\IMecanicoService.cs",
+              "RelativeToolTip": "RM550366.Business\\IMecanicoService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T23:30:14.2Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Mecanico.cs",
+              "DocumentMoniker": "C:\\Users\\labsfiap\\source\\repos\\RM550366.Model\\RM550366.Model\\Mecanico.cs",
+              "RelativeDocumentMoniker": "RM550366.Model\\Mecanico.cs",
+              "ToolTip": "C:\\Users\\labsfiap\\source\\repos\\RM550366.Model\\RM550366.Model\\Mecanico.cs",
+              "RelativeToolTip": "RM550366.Model\\Mecanico.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAAwB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T23:18:19.757Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

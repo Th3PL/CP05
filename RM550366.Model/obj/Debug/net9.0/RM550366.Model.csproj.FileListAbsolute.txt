@@ -1,0 +1,11 @@
+C:\Users\labsfiap\source\repos\RM550366.Model\RM550366.Model\bin\Debug\net9.0\RM550366.Model.deps.json
+C:\Users\labsfiap\source\repos\RM550366.Model\RM550366.Model\bin\Debug\net9.0\RM550366.Model.dll
+C:\Users\labsfiap\source\repos\RM550366.Model\RM550366.Model\bin\Debug\net9.0\RM550366.Model.pdb
+C:\Users\labsfiap\source\repos\RM550366.Model\RM550366.Model\obj\Debug\net9.0\RM550366.Model.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\labsfiap\source\repos\RM550366.Model\RM550366.Model\obj\Debug\net9.0\RM550366.Model.AssemblyInfoInputs.cache
+C:\Users\labsfiap\source\repos\RM550366.Model\RM550366.Model\obj\Debug\net9.0\RM550366.Model.AssemblyInfo.cs
+C:\Users\labsfiap\source\repos\RM550366.Model\RM550366.Model\obj\Debug\net9.0\RM550366.Model.csproj.CoreCompileInputs.cache
+C:\Users\labsfiap\source\repos\RM550366.Model\RM550366.Model\obj\Debug\net9.0\RM550366.Model.dll
+C:\Users\labsfiap\source\repos\RM550366.Model\RM550366.Model\obj\Debug\net9.0\refint\RM550366.Model.dll
+C:\Users\labsfiap\source\repos\RM550366.Model\RM550366.Model\obj\Debug\net9.0\RM550366.Model.pdb
+C:\Users\labsfiap\source\repos\RM550366.Model\RM550366.Model\obj\Debug\net9.0\ref\RM550366.Model.dll

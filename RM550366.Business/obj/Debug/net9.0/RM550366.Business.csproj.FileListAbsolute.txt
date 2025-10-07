@@ -1,0 +1,17 @@
+C:\Users\labsfiap\source\repos\RM550366.Model\RM550366.Business\obj\Debug\net9.0\RM550366.Business.csproj.AssemblyReference.cache
+C:\Users\labsfiap\source\repos\RM550366.Model\RM550366.Business\obj\Debug\net9.0\RM550366.Business.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\labsfiap\source\repos\RM550366.Model\RM550366.Business\obj\Debug\net9.0\RM550366.Business.AssemblyInfoInputs.cache
+C:\Users\labsfiap\source\repos\RM550366.Model\RM550366.Business\obj\Debug\net9.0\RM550366.Business.AssemblyInfo.cs
+C:\Users\labsfiap\source\repos\RM550366.Model\RM550366.Business\obj\Debug\net9.0\RM550366.Business.csproj.CoreCompileInputs.cache
+C:\Users\labsfiap\source\repos\RM550366.Model\RM550366.Business\bin\Debug\net9.0\RM550366.Business.deps.json
+C:\Users\labsfiap\source\repos\RM550366.Model\RM550366.Business\bin\Debug\net9.0\RM550366.Business.dll
+C:\Users\labsfiap\source\repos\RM550366.Model\RM550366.Business\bin\Debug\net9.0\RM550366.Business.pdb
+C:\Users\labsfiap\source\repos\RM550366.Model\RM550366.Business\bin\Debug\net9.0\RM550366.Data.dll
+C:\Users\labsfiap\source\repos\RM550366.Model\RM550366.Business\bin\Debug\net9.0\RM550366.Model.dll
+C:\Users\labsfiap\source\repos\RM550366.Model\RM550366.Business\bin\Debug\net9.0\RM550366.Data.pdb
+C:\Users\labsfiap\source\repos\RM550366.Model\RM550366.Business\bin\Debug\net9.0\RM550366.Model.pdb
+C:\Users\labsfiap\source\repos\RM550366.Model\RM550366.Business\obj\Debug\net9.0\RM550366.D5A6F5BE.Up2Date
+C:\Users\labsfiap\source\repos\RM550366.Model\RM550366.Business\obj\Debug\net9.0\RM550366.Business.dll
+C:\Users\labsfiap\source\repos\RM550366.Model\RM550366.Business\obj\Debug\net9.0\refint\RM550366.Business.dll
+C:\Users\labsfiap\source\repos\RM550366.Model\RM550366.Business\obj\Debug\net9.0\RM550366.Business.pdb
+C:\Users\labsfiap\source\repos\RM550366.Model\RM550366.Business\obj\Debug\net9.0\ref\RM550366.Business.dll
